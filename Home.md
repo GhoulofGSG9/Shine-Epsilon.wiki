@@ -27,3 +27,8 @@ All Settings are stored in the config/shine/plugins folder beside all other shin
 
 ## Plugin information
 These are all the plugins that are shipped with Extra Plugin Package:
+
+* [CrossSpawns](https://github.com/BrightPaul/ShineExtraPlugins/wiki/CrossSpawns)
+* [ExtraIps](https://github.com/BrightPaul/ShineExtraPlugins/wiki/ExtraIps)
+* [PasswordReset](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PasswordReset)
+* [PregamePlus](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PregamePlus)
