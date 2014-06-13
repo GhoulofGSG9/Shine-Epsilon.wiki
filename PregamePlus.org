@@ -13,7 +13,7 @@ The plugin doesn't change the start game rules of ns2 in any way. It is also com
 
 You may see some gui bugs (not critical or causing any issues) with some gamemode mods but the plugin still works.
 
-**Why use this instead of the original?
+** Why use this instead of the original?
 This version of PregamePlus uses a different way to unlock the techs and causes by this less network traffic and also avoids so to conflict with other mods.
 
 ** Default Config
