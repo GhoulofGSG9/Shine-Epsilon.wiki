@@ -1,7 +1,7 @@
 ** Overview
 This Plugin allows you to force set spawns for a given map.
 
-To have a look at the exact spawn variant possible at each map with this plugin look into the [mods map folder](https://github.com/BrightPaul/ShineExtraPlugins/tree/master/maps). 
+To have a look at the exact spawn variant possible at each map with this plugin look into the [[https://github.com/BrightPaul/ShineExtraPlugins/tree/master/maps][mods map folder]]. 
 
 Each text file contains the given spawnpoint table for the map it is named after.
 
