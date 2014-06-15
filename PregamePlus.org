@@ -21,15 +21,21 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "StatusTextPosY": 0.45,
-    "StatusTextColour" = [ 0, 255, 255 ],
-    "CheckLimit": true,
-    "AllowMines": true,
-    "ExtraMessageLine": "",
+    {
+    "StatusTextColour": [ 0, 255, 255 ],
+    "PregameArmorLevel": 3,
+    "PregameWeaponLevel": 3,
     "LimitToggleDelay": 30,
-    "AllowOnosExo": true,
+    "PregameAlienUpgradesLevel": 3,
+    "AllowMines": true,
+    "StatusTextPosY": 0.45,
+    "CheckLimit": true,
+    "ExtraMessageLine": "",
     "StatusTextPosX": 0.05,
-    "PlayerLimit": 8
+    "PregameBiomassLevel": 9,
+    "PlayerLimit": 8,
+    "AllowOnosExo": true
+}
 }
 #+END_EXAMPLE
 
@@ -47,4 +53,7 @@ The file should be called "PregamePlus.json" and should be placed in the directo
 |StatusTextColour| RGB color code used for the Status Message|
 |ExtraMessageLine| Extra line that gets added to the Status Message|
 |LimitToggleDelay| Time in seconds after which the "Sandbox Mode" gets enabled or disabled once the playerlimit check got triggered|
-
+|PregameBiomassLevel| Level of Biomass that gets unlocked in the "Sandbox"- Mode|
+|PregameArmorLevel| Armor Upgrdae Level that gets unlocked in the "Sandbox"- Mode|
+|PregameWeaponLevel| Armor Weapon Level that gets unlocked in the "Sandbox"- Mode|
+|PregameAlienUpgradesLevel|Level that gets applied on all Alien Upgrades in the "Sandbox"- Mode|
