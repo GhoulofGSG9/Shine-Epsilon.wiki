@@ -28,8 +28,9 @@ All Settings are stored in the config/shine/plugins folder beside all other shin
 ## Plugin information
 These are all the plugins that are shipped with Extra Plugin Package:
 
+* [AdminMenuButton](https://github.com/BrightPaul/ShineExtraPlugins/wiki/AdminMenuButton)
+* [Comm Bans](https://github.com/BrightPaul/ShineExtraPlugins/wiki/Comm-Bans)
 * [CrossSpawns](https://github.com/BrightPaul/ShineExtraPlugins/wiki/CrossSpawns)
 * [ExtraIps](https://github.com/BrightPaul/ShineExtraPlugins/wiki/ExtraIps)
 * [PasswordReset](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PasswordReset)
 * [PregamePlus](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PregamePlus)
-* [Comm Bans](https://github.com/BrightPaul/ShineExtraPlugins/wiki/Comm-Bans)
