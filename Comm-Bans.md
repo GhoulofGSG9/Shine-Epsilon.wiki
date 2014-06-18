@@ -8,30 +8,30 @@ To add a ban for a player that's not in your server, you can either use the inga
 
 ```
 {
- "DefaultBanTime": 60,
- "GetBansFromWeb": false,
- "BansURL": "",
- "BansSubmitURL": "",
- "BansSubmitArguments": {},
- "GetBansWithPOST": false,
- "MaxSubmitRetries": 3,
- "SubmitTimeout": 5, 
- "Banned": {
- "123456": {
- "UnbanTime": 1357055089,
- "Name": "Someone",
- "BannedBy": "Person8880",
- "Duration": 3600,
- "Reason": "Griefing."
- },
- "8765432": {
- "UnbanTime": 0,
- "Name": "Someone else",
- "BannedBy": "Person8880",
- "Duration": 0,
- "Reason": "Trolling."
- },
- }
+    "DefaultBanTime": 60,
+    "GetBansFromWeb": false,
+    "BansURL": "",
+    "BansSubmitURL": "",
+    "BansSubmitArguments": {},
+    "GetBansWithPOST": false,
+    "MaxSubmitRetries": 3,
+    "SubmitTimeout": 5,
+    "Banned": {
+        "123456": {
+            "UnbanTime": 1357055089,
+            "Name": "Someone",
+            "BannedBy": "Person8880",
+            "Duration": 3600,
+            "Reason": "Griefing."
+        },
+        "8765432": {
+            "UnbanTime": 0,
+            "Name": "Someone else",
+            "BannedBy": "Person8880",
+            "Duration": 0,
+            "Reason": "Trolling."
+        }
+    }
 }
 ```
 
