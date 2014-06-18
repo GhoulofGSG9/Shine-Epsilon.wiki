@@ -32,3 +32,4 @@ These are all the plugins that are shipped with Extra Plugin Package:
 * [ExtraIps](https://github.com/BrightPaul/ShineExtraPlugins/wiki/ExtraIps)
 * [PasswordReset](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PasswordReset)
 * [PregamePlus](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PregamePlus)
+* [Comm Bans](https://github.com/BrightPaul/ShineExtraPlugins/wiki/Comm-Bans)
