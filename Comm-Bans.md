@@ -1,5 +1,5 @@
 ## Overview
-+The bans plugin provides banning system for people who should not be able to command (enter a command structure). Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Commbans.json.
+The bans plugin provides banning system for people who should not be able to command (enter a command structure). Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Commbans.json.
 
 Web bans files have to be **Shine commbans plugin config** format (note that bans must be in the "Banned" sub-table for the Shine format, so just copy the bans config file to your website if you use the Shine format).
 
