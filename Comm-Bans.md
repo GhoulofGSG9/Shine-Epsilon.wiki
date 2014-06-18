@@ -1,0 +1,109 @@
+## Overview
++The bans plugin provides banning system for people who should not be able to command (enter a command structure). Bans are stored in the JSON file associated with the plugin. By default, this file is located in config://shine/plugins/Commbans.json.
+
+Web bans files have to be **Shine commbans plugin config** format (note that bans must be in the "Banned" sub-table for the Shine format, so just copy the bans config file to your website if you use the Shine format).
+
+## Config
+To add a ban for a player that's not in your server, you can either use the ingame command **sh_commbanid**, or add it to the file manually. A typical ban config file will look like this:
+
+```
+{
+ "DefaultBanTime": 60,
+ "GetBansFromWeb": false,
+ "BansURL": "",
+ "BansSubmitURL": "",
+ "BansSubmitArguments": {},
+ "GetBansWithPOST": false,
+ "MaxSubmitRetries": 3,
+ "SubmitTimeout": 5, 
+ "Banned": {
+ "123456": {
+ "UnbanTime": 1357055089,
+ "Name": "Someone",
+ "BannedBy": "Person8880",
+ "Duration": 3600,
+ "Reason": "Griefing."
+ },
+ "8765432": {
+ "UnbanTime": 0,
+ "Name": "Someone else",
+ "BannedBy": "Person8880",
+ "Duration": 0,
+ "Reason": "Trolling."
+ },
+ }
+}
+```
+
+If you place bans in the "Banned" table in the same way as "123456" is, you can add bans without touching the game console. Note that the important parts are "UnbanTime" and "Duration". The rest of it is just extra information for you to see what the ban was for and who did it.
+
+Option | Description
+------ | -----------
+DefaultBanTime | Time in minutes to ban by default if you do not give a time.
+GetBansFromWeb | If set to true, the ban list will be loaded from the URL given in BansURL.
+BansURL | URL to get ban data from is GetBansFromWeb is set to true.
+BansSubmitURL | URL to submit bans and unbans to.
+BansSubmitArguments | Extra arguments to send in the POST request. For example, a private key to authenticate.
+GetBansWithPOST | If set to true, then the bans data will be requested using POST and will send the extra keys in BansSubmitArguments".
+MaxSubmitRetries | Sets how many times the plugin should retry sending a ban/unban request if it timed out.
+SubmitTimeout | How long, in seconds, with no response before we consider the ban/unban request to be timed out.
+
+## Commands
+
+Command | Chat Command | Arguments | Description
+------- | ------------ | --------- | -----------
+sh_commban | !commban | \<player\> \<duration\> \<reason\> | Bans the given player for the given duration and reason. Both duration and reason are optional.
+sh_communban | !communban | \<steamid\> | Unbans the given Steam ID.
+sh_commbanid | !commbanid | \<steamid\> \<duration\> \<reason\> | Bans the given Steam ID for the given duration and reason. Player does not have to be in the server.
+sh_commlistbans | N/A | N/A | Lists all stored commbans to your console.
+sh_commforcebansync | N/A | N/A | Forces the plugin to request bans from your website.
+
+## Web API
+To submit bans to your website, you need to setup a script that takes the input the bans plugin gives it, and returns a fixed result.
+
+Bans will be made effective immediately upon running the ban command, it won't wait for the web server. However, if the web server returns a JSON response with:
+```
+{
+ "success": false
+}
+```
+then the ban will be removed. Timeouts to the web server will make it retry. If it reaches the max retries with no response, it assumes the ban should stay and won't try again. You'll need to run the command again to get it to the web server if it didn't.
+Ban data is submitted as follows:
+
+`http://www.yoursite.com/submit.php?bandata={JSON data here}&unban=0&yourextrakeys=stuff`
+
+where bandata is the JSON format:
+```
+{
+ "Name": "Player's name",
+ "ID": 654321,
+ "Duration": 3600,
+ "UnbanTime": 9999999,
+ "BannedBy": "Me",
+ "BannerID": 123456,
+ "Reason": "Witty reason here.",
+ "Issued": 900000
+}
+```
+The `UnbanTime` and `Issued` entries are timestamps.
+For unbans, data is submitted as follows:
+
+`http://www.yoursite.com/submit.php?unbandata={JSON data here}&unban=1&yourextrakeys=stuff`
+
+where `unbandata` is the JSON format:
+```
+{
+ "ID": 654321,
+ "UnbannerID": 123456
+}
+```
+Note that "UnbannerID" may be 0 for automatic ban removals.
+
+As for bans, return JSON:
+
+```
+{
+ "success": true
+}
+```
+to allow the unban to pass, or set `success` to false to get it to reinstate the ban. 
