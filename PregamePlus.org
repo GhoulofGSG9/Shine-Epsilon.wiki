@@ -5,7 +5,7 @@ PregamePlus aims to help low population servers start up and reduce the rate at 
 
 It unlocks a "Sandbox" Playmode while the round hasn't started yet so the players have access to all weapons, upgrades and alien classes.
 
-To make sure players don't misunderstand this "Sandbox Mode" as a started game the plugin displayes a StatusMessage and the scoreboard doesn't get updated at all.
+To make sure players don't misunderstand this "Sandbox Mode" as a started game the plugin displayes a status message and the scoreboard doesn't get updated at all.
 
 This "Sandbox Mode" avoids that ppl get bored while pregame and leave the server.
 
