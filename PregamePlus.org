@@ -1,7 +1,7 @@
 ** Overview
 This plugin is a rewrite of the original [[http://steamcommunity.com/sharedfiles/filedetails/?id=210255173][PregamePlus by Wiggly]]
 
-PregamePlus aims to help low population servers start up and reduce the rate at which it dies.
+PregamePlus aims to help low population servers start up and reduces the rate at which they might get empty.
 
 It unlocks a "Sandbox" Playmode while the round hasn't started yet so the players have access to all weapons, upgrades and alien classes.
 
