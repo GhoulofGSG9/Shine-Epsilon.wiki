@@ -2,7 +2,7 @@ Shine Extra Plugins is a plugin package for the NS2 Mod [Shine](https://github.c
 
 This means every included plugin needs the Shine Core to run.
 
-The Steam Workshop mod ID for NS2Stats is: **c6fbbb0**
+The Steam Workshop mod ID is: **c6fbbb0**
 
 ## Overview
 For informations about installing and setting it up please look below.
