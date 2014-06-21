@@ -21,7 +21,6 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    {
     "StatusTextColour": [ 0, 255, 255 ],
     "PregameArmorLevel": 3,
     "PregameWeaponLevel": 3,
@@ -35,7 +34,6 @@ The default config looks something like this:
     "PregameBiomassLevel": 9,
     "PlayerLimit": 8,
     "AllowOnosExo": true
-}
 }
 #+END_EXAMPLE
 
