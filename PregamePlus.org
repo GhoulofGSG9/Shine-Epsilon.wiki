@@ -33,7 +33,8 @@ The default config looks something like this:
     "StatusTextPosX": 0.05,
     "PregameBiomassLevel": 9,
     "PlayerLimit": 8,
-    "AllowOnosExo": true
+    "AllowOnosExo": true,
+    "AllowCommanding": true
 }
 #+END_EXAMPLE
 
@@ -46,6 +47,7 @@ The file should be called "PregamePlus.json" and should be placed in the directo
 |PlayerLimit|Limit used at the playercount check|
 |AllowOnosExo|Should Onos and Exos be avaible in the "Sandbox Mode"|
 |AllowMines|Should Mines be avaible in the "Sandbox Mode"|
+|AllowCommanding|Should Commanders be able to command in the "Sandbox Mode"|
 |StatusTextPosX| X-Position of the Status Message|
 |StatusTextPosY| Y-Position of the Status Message|
 |StatusTextColour| RGB color code used for the Status Message|
