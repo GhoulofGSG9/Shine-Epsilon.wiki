@@ -56,4 +56,4 @@ The file should be called "config.json".
 ** Config Options
 |Option|Description|
 |------+-----------|
-|Maps|This is a list of maps which the plugin supports atm. To diable a given map change its entry in the list to true or false.|
+|Maps|This is a list of maps for which the plugin generates spawn set-up config files by default. To enable/disable custom spawns for a given map change its entry in the list to true or false.|
