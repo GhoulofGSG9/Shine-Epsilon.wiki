@@ -30,7 +30,7 @@ These are all the plugins that are shipped with Extra Plugin Package:
 
 * [AdminMenuButton](https://github.com/BrightPaul/ShineExtraPlugins/wiki/AdminMenuButton)
 * [Comm Bans](https://github.com/BrightPaul/ShineExtraPlugins/wiki/Comm-Bans)
-* [CustomSpawns](https://github.com/BrightPaul/ShineExtraPlugins/wiki/CrossSpawns)
+* [CustomSpawns](https://github.com/GhoulofGSG9/ShineExtraPlugins/wiki/CustomSpawns)
 * [ExtraIps](https://github.com/BrightPaul/ShineExtraPlugins/wiki/ExtraIps)
 * [PasswordReset](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PasswordReset)
 * [PregamePlus](https://github.com/BrightPaul/ShineExtraPlugins/wiki/PregamePlus)
