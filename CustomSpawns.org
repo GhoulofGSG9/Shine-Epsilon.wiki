@@ -1,0 +1,59 @@
+** Overview
+This Plugin allows you to define the base spawns of the teams for each map and the possible spawn combinations yourself.
+
+All configs can be found in config://shine/plugins/customspawns/. The file defining the spawns for a given map has to be named like the map.
+
+By default will the plugin generate default spawn set-up files forcing cross-possition base spawns on all vanilla maps.
+
+** Spawn Set-Up Config Syntax
+#+BEGIN_EXAMPLE
+[
+    {
+        "enemyspawns": [
+            "Atrium"
+        ],
+        "name": "Sub Access",
+        "team": "both"
+    },
+    {
+        "enemyspawns": [
+            "Sub Access"
+        ],
+        "name": "Atrium",
+        "team": "both"
+    }
+]
+#+END_EXAMPLE
+
+This basically is a list of possible base spawn positions for the given map summit. Each spawn point has 3 attributes:
+
+|Name|Description|Values|
+|------+-----+-----|
+|name|name of the spawn room| the name of the possible room to spawn (needs a tech point)|
+|team|name of teams that are allowed to spawn at this spawn point| "both", "marines", "aliens"|
+|enemyspawns|names of the spawns that should be used if marines (team 1) spawns at this spawn point| names of the given spawn points|
+
+** Default Base Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Maps": {
+        "ns2_veil": false,
+        "ns2_docking": true,
+        "ns2_mineshaft": true,
+        "ns2_descent": true,
+        "ns2_summit": true,
+        "ns2_biodome": true,
+        "ns2_kodiak": false,
+        "ns2_eclipse: false,
+    }
+}
+#+END_EXAMPLE
+
+The file should be called "config.json".
+
+** Config Options
+|Option|Description|
+|------+-----------|
+|Maps|This is a list of maps which the plugin supports atm. To diable a given map change its entry in the list to true or false.|
