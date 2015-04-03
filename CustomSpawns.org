@@ -25,13 +25,15 @@ By default will the plugin generate default spawn set-up files forcing cross-pos
 ]
 #+END_EXAMPLE
 
-This basically is a list of possible base spawn positions for the given map summit. Each spawn point has 3 attributes:
+This basically is a list of possible base spawn positions for the given map summit. There has to be a valid spawn for each team in the used map-config file. 
+
+Each spawn point has 3 attributes (or at least 2 in case of an alien spawn):
 
 |Name|Description|Values|
 |------+-----+-----|
 |name|name of the spawn room| the name of the possible room to spawn (needs a tech point)|
 |team|name of teams that are allowed to spawn at this spawn point| "both", "marines", "aliens"|
-|enemyspawns|names of the spawns that should be used if marines (team 1) spawns at this spawn point| names of the given spawn points|
+|enemyspawns|names of the spawns that should be used for the second team in case the first team (in vanilla marines) spawn at this spawn. This attribute is not used for aliens only spawns and is allowed to be missing for those.| names of the given enemy spawn points|
 
 ** Default Base Config
 The default config looks something like this:
