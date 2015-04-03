@@ -32,7 +32,7 @@ Each spawn point has 3 attributes (or at least 2 in case of an alien spawn):
 |Name|Description|Values|
 |------+-----+-----|
 |name|name of the spawn room| the name of the possible room to spawn (needs a tech point)|
-|team|name of teams that are allowed to spawn at this spawn point| "both", "marines", "aliens"|
+|team|name of teams that are allowed to spawn at this spawn point| "none", "both", "marines", "aliens"|
 |enemyspawns|names of the spawns that should be used for the alien team in case the marine team spawns at this spawn. This attribute is not used for "aliens only"-spawns and gets ignored for those.| names of the given enemy spawn points|
 
 ** Default Base Config
