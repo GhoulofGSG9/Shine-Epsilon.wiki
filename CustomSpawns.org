@@ -27,7 +27,7 @@ By default will the plugin generate default spawn set-up files forcing cross-pos
 
 This basically is a list of possible base spawn positions for the given map summit. There has to be a valid spawn for each team in the used map-config file.
 
-You can use the *sh_dumpspawns* to dump the vanilla spawn configuration into a map config and use that file as template for the given map.
+You can use the *sh_dumpspawns* command to dump the vanilla spawn configuration into a map config and use that file as template for the given map.
 
 Each spawn point has 3 attributes (or at least 2 in case of an alien spawn):
 
