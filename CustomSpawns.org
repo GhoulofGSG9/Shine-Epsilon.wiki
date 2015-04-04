@@ -65,4 +65,4 @@ The file should be called "config.json".
 ** Commands
 |Command|Chat Command|Arguments|Description|
 |-------+------------+---------+-----------|
-|sh_dumpspawns|!dumpspawns|The dump filename (optional, by default the file will be name mapname_dumped.json|Dumps the vanilla spawn configuration into a map con-fig file with the given name.|
+|sh_dumpspawns|!dumpspawns|The dump's filename (optional, by default the file will be name mapname_dumped.json|Dumps the vanilla spawn configuration into a map con-fig file with the given name.|
