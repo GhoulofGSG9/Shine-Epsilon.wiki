@@ -1,5 +1,5 @@
 ** Overview
-This Plugin allows you to define the base spawns of the teams for each map and the possible spawn combinations yourself.
+This plugin allows you to define the base spawns of the teams for each map and the possible spawn combinations yourself.
 
 All configs can be found in config://shine/plugins/customspawns/. The file defining the spawns for a given map has to be named like the map.
 
@@ -25,7 +25,9 @@ By default will the plugin generate default spawn set-up files forcing cross-pos
 ]
 #+END_EXAMPLE
 
-This basically is a list of possible base spawn positions for the given map summit. There has to be a valid spawn for each team in the used map-config file. 
+This basically is a list of possible base spawn positions for the given map summit. There has to be a valid spawn for each team in the used map-config file.
+
+You can use the *sh_dumpspawns* to dump the vanilla spawn configuration into a map config and use that file as template for the given map.
 
 Each spawn point has 3 attributes (or at least 2 in case of an alien spawn):
 
@@ -59,3 +61,8 @@ The file should be called "config.json".
 |Option|Description|
 |------+-----------|
 |Maps|This is a list of maps for which the plugin generates spawn set-up config files by default. To enable/disable custom spawns for a given map change its entry in the list to true or false.|
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_dumpspawns|!dumpspawns|The dump filename (optional, by default the file will be name mapname_dumped.json|Dumps the vanilla spawn configuration into a map con-fig file with the given name.|
