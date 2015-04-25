@@ -1,0 +1,28 @@
+** Overview
+This little Plugin uses the Ns2Stats.com database to give players on your server automatically certain Badges.
+
+"Ns2stats Badges" needs this [[http://steamcommunity.com/sharedfiles/filedetails/?id=191973881][mod]] to work properly.
+
+If you want to add yourself custom badges you will need to activate the [[https://github.com/Person8880/Shine/wiki/Badges][Badge Plugin]] of Shine
+
+Here is a image how the result looks like:
+[[http://img96.imageshack.us/img96/1340/uu9k.jpg]]
+
+
+** Default Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    "Steambadges": true,
+    "Flags": true
+  }
+#+END_EXAMPLE
+
+The file should be called "EpsilonBadges.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+** Config Options
+|Option|Description|
+|------+-----------|
+|Steambadges|Will enable the ns2 badges earned by collecting steam trading card sets|
+|Flags|Will enable flags based on the players IP.|
