@@ -50,8 +50,8 @@ The file should be called "Killstreak.json" and should be placed in the director
 
 **** Client Config:
 |Option|Description|
-|PlaySounds|If true, killstreak sounds are played at client.|
-|SoundVolume|Determs the volume in % of played sound, must be between 0 - 200 %.|
+|PlaySounds|If true, the killstreak sounds are played at client.|
+|SoundVolume|The sounds volume, has to be be between 0 - 200 %.|
 
 ** Client Commands
 |Command|Arguments|Description|
