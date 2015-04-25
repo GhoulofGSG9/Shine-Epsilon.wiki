@@ -7,7 +7,7 @@ There are two modes:
 1. Hive Level based
 2. Hive Playtime based
 
-Players with access to *sh_mentor* will be ignored by this plugin.
+Players with access to *sh_ignorestatscheck* will be ignored by this plugin.
 
 ** Default Config
 The default config looks something like this:
