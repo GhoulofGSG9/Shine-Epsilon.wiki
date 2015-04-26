@@ -17,13 +17,13 @@ In case you want to exclude a certain use from getting checked by this plugin ju
     "CheckEconomyBans":true
   }
 #+END_EXAMPLE
-
-The file should be called "VACPlus.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
-
-|Name|Description|
+|Option name|Description|
 |----+------|
 |CheckVACBans|If set true the plugin will check all players for VAC Bans. Those get issued for cheating in games.|
 |CheckCommunityBans|If set true the plugin will check all players for VAC Community Bans. Those get issued for behaving bad in the steam forums.|
 |CheckEconomyBans|If set true the plugin will check all players for VAC Economy Bans. Those get issued for e.g scamming other player via the steam economy system.|
 |MaxDaysSinceLastSteamBan|[VAC] bans have to be issued less that this amount of days ago to affect the plug-in's checks. Set this to 0 to take all VAC bans into account.|
 |AutoBan|If set true the plugin will ban users who failed the checks automatically for the by **BanTime** given amount of minutes.|
+
+
+The file should be called "VACPlus.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
