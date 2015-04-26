@@ -17,7 +17,7 @@ In case you want to exclude a certain use from getting checked by this plugin ju
     "AutoBan":true,
     "CheckEconomyBans":true
   }
-#+BEGIN_EXAMPLE
+#+END_EXAMPLE
 
 |Name|Description|
 |----+------|
