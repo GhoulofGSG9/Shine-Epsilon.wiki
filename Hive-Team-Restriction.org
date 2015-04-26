@@ -6,7 +6,7 @@ Each of the plug-ins check is independent from each other so you can combine the
 
 You can either just block players from joining the teams or can automatically kick them.
 
-If you would like to exclude a user from the checks just grant him access to ***sh_ignorestatscheck .
+If you would like to exclude a user from the checks just grant him access to *sh_ignorestatscheck* .
 
 ** Config
 
@@ -70,4 +70,4 @@ The file should be called "HiveTeamRestriction.json" and should be placed in the
 |WaitMessage|The message which gets send to the player in case their data hasn't been fetched completely yet. The maximum time for fetching is 15 sec after that we assume that the given service are off-line and will ignore the affected checks.|
 |BlockMessage|The message which gets send to the player in case the failed a check, the check settings will be attached to this message.|
 |ShowInform|If set true the InformMessage is send to the players after they connected.|
-|Kick|If set true the plug-in will kick players, who failed a check. It will show the *** KickMessage in that case and performs the kick after a short delay set by the *** Kicktime option|
+|Kick|If set true the plug-in will kick players, who failed a check. It will show the *KickMessage* in that case and performs the kick after a short delay set by the *Kicktime* option|
