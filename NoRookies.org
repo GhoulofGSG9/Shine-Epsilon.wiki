@@ -5,7 +5,7 @@ It uses the UWE Hive ( and the Steam API ) to get the players total playtime and
 
 At the moment it allows you to block that players can join any team or that players are able to enter the Command Chair/Hive.
 
-Players with access to *sh_ignorestatscheck* will be ignored by this plugin.
+Players with access to *sh_ignorestatscheck* will be ignored by this plug-in.
 
 ** Default Config
 The default config looks something like this:
@@ -33,26 +33,22 @@ The default config looks something like this:
 
 The file should be called "NoRookies.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-The %s placeholders will be replaced by given plugin message values.
+The %s placeholders will be replaced by given plug-in message values.
 
 ** Config Options
 |Option|Description|Message Values|
 |------+-----------|------|
-|MinPlaytime| Playtime ( in hours ) players have to fit to to pass the team check|  |
-|MinComPlaytime| Playtime ( in hours ) players have to fit to to pass the comm check|  |
-|BlockCC|If true, the plugin will block access to command chair for player who doesn't fit to the MinComPlaytime|  |
-|BlockTeams|If true, the plugin will block access to teams for player who doesn't fit to the MinPlaytime|  |
-|ShowSwitchAtBlock|If true, the plugin will show the switchmenu of the [[https://github.com/Person8880/Shine/wiki/Server-switch][Server Switch Plugin]] if a player gets blocked|  |
-|AllowSpectating|If true, the plugin will not block access to the spectator team|  |
-|InformAtConnect|If true the InformMessage is shown to rookies after they connect| |
-|InformMessage|Message which is shown to rookies at connect if InformAtConnect is true| |
-|BlockMessage|Message which will send to player who fail the playtime check|  |
-|MinPlayers|Until not more than the MinPlayers are at the server no rookies will stay disabled|  |
-|DisableAfterRoundtime|After this amount of minutes after a round start, they plugin will disable itself until roundend, 0 will disable this function.|  |
-|MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
-|UseSteamTime|If true, they plugin will try to fetch the playtime directly from steam and use it if accessable (Steam profile of use has to be public for that)| |
-|ForceSteamTime| If set true the plugin will only use the playtime it got from steam and all players without a public steam profile will have a playtime of 0 hours. If steam should be down all player will pass the checks.| |
-|Kick|If true blocked players will be kicked after given time. | |
-|KickTime|Time in seconds until a player is kicked if KickBlockedPlayers is true.| |
+|MinPlaytime| Playtime (in hours) players have to fit to to pass the team check|  |
+|MinComPlaytime| Playtime (in hours) players have to fit to to pass the comm check|  |
+|BlockCC|If true, the plug-in will block access to command chair for player who doesn't fit to the *MinComPlaytime*|  |
+|BlockTeams|If true, the plug-in will block access to teams for player who doesn't fit to the *MinPlaytime*|  |
+|ShowSwitchAtBlock|If true, the plug in will show the switch menu of the [[https://github.com/Person8880/Shine/wiki/Server-switch][Server Switch Plugin]] if a player fails the check|  |
+|AllowSpectating|If true, the plug-in will not block access to the spectator team|  |
+|ShowInform|If true the *InformMessage' is shown to players after they have connected| |
+|BlockMessage|Message which will be send to player who didn't pass the check.|  |
+|MinPlayers|If the human player count is below this limit, this plug-in won't check any user|  |
+|DisableAfterRoundtime|After this amount of minutes after a round start, they plug-in be inactive until the round end, 0 will disable this function.|  |
+|UseSteamTime|If true, they plug-in will fetch the playtime directly from steam via the steam web api. Have in mind this only works with public visible steam profiles| |
+|Kick|If true blocked players will be kicked after the by *Kicktime* given seconds. | |
 |KickMessage|Message which is shown before a player is kicked| time left until kick |
-|WaitMessage|Message shown to users we haven't got the data from yet and still waiting for answers.| |
+|WaitMessage|Message shown to users in case we are still fetching their data (takes max 15 seconds)| |
