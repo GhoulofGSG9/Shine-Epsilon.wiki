@@ -7,7 +7,6 @@ Furthermore you can also automatically block those player for a certain amount o
 In case you want to exclude a certain use from getting checked by this plugin just grant him access to *sh_ignorevacbans*
 
 ** Config
-
 #+BEGIN_EXAMPLE
 {
     "BanTime":60,
@@ -18,6 +17,8 @@ In case you want to exclude a certain use from getting checked by this plugin ju
     "CheckEconomyBans":true
   }
 #+END_EXAMPLE
+
+The file should be called "VACPlus.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
 |Name|Description|
 |----+------|
