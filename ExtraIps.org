@@ -1,6 +1,6 @@
 ** Overview
 
-This plugin allows you to let the marine team spawn with a number of extra Infantry depending on the total count of players who are connected to the plaer at round start.
+This plugin allows you to let the marine team spawn with a number of extra Infantry depending on the total count of players who are connected to the player at round start.
 
 ** Default Config
 The default config looks something like this:
@@ -11,7 +11,7 @@ The default config looks something like this:
   }
 #+END_EXAMPLE
 
-The file should be called "ExtraIps.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+The file should be called "ExtraIps.json" and should be placed in the directory defined as your plugins config directory (default is config://shine/plugins).
 
 ** Config Options
 |Option|Description|
