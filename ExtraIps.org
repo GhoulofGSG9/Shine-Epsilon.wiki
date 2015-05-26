@@ -1,6 +1,6 @@
 ** Overview
 
-This plugin allows you to let the marine team spawn with a number of extra Infantry depending on the total count of players who are connected to the player at round start.
+This plugin allows you to let the marine team spawn with a number of extra Infantry Portals depending on the total count of players who are connected to the player at round start.
 
 ** Default Config
 The default config looks something like this:
@@ -16,4 +16,4 @@ The file should be called "ExtraIps.json" and should be placed in the directory 
 ** Config Options
 |Option|Description|
 |------+-----------|
-|MinPlayer|Each number in this value list is the playerlimit for one ip. So 2 list entries = 2 Ips and so on.|
+|MinPlayer|Each number in this value list is the player limit for one Infantry Portal. So 2 list entries = 2 Ips and so on.|
