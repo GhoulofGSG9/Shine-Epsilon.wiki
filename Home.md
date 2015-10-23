@@ -1,6 +1,6 @@
 ## Overview
 
-The Epsilon Package ( short: ɛ ) is plug-in package for the Natural Selection 2 mod [Shine](https://github.com/Person8880/Shine/wiki)
+The Epsilon Package ( short: ɛ ) is a plug-in package for the Natural Selection 2 modification [Shine](https://github.com/Person8880/Shine/wiki)
 
 It is "something" and "almost nothing" at the same time.
 
