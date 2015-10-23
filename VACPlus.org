@@ -4,7 +4,7 @@ This plug-in allows you to automatically kick players, who are banned in certain
 
 Furthermore you can also automatically block those player for a certain amount of time.
 
-In case you want to exclude a certain use from getting checked by this plugin just grant him access to *sh_ignorevacbans*
+In case you want to exclude a certain user from getting checked by this plugin just grant him access to *sh_ignorevacbans*
 
 ** Config
 #+BEGIN_EXAMPLE
@@ -23,7 +23,7 @@ In case you want to exclude a certain use from getting checked by this plugin ju
 |CheckCommunityBans|If set true the plugin will check all players for VAC Community Bans. Those get issued for behaving bad in the steam forums.|
 |CheckEconomyBans|If set true the plugin will check all players for VAC Economy Bans. Those get issued for e.g scamming other player via the steam economy system.|
 |MaxDaysSinceLastSteamBan|[VAC] bans have to be issued less that this amount of days ago to affect the plug-in's checks. Set this to 0 to take all VAC bans into account.|
-|AutoBan|If set true the plugin will ban users who failed the checks automatically for the by **BanTime** given amount of minutes.|
+|AutoBan|If set true the plugin will ban users who failed the checks automatically for the by *BanTime* given amount of minutes.|
 
 
 The file should be called "VACPlus.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
