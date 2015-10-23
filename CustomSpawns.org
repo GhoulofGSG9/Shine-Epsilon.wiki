@@ -3,7 +3,7 @@ This plugin allows you to define the base spawns of the teams for each map and t
 
 All configs can be found in config://shine/plugins/customspawns/. The file defining the spawns for a given map has to be named like the map.
 
-By default will the plugin generate default spawn set-up files forcing cross-possition base spawns on all vanilla maps.
+By default will the plugin generate default spawn setup files forcing cross-possition spawns on all vanilla maps.
 
 ** Spawn Set-Up Config Syntax
 #+BEGIN_EXAMPLE
