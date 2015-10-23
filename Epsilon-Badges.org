@@ -1,7 +1,7 @@
 ** Overview
 This little plugin uses different web APIs to give players on your server automatically certain Badges.
 
-"Ns2stats Badges" needs this [[http://steamcommunity.com/sharedfiles/filedetails/?id=191973881][mod]] to work properly.
+This plugin needs [[http://steamcommunity.com/sharedfiles/filedetails/?id=191973881][Badges+]] to work properly.
 
 If you want to add yourself custom badges you will need to activate the [[https://github.com/Person8880/Shine/wiki/Badges][Badge Plugin]] of Shine
 
