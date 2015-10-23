@@ -1,5 +1,5 @@
 ** Overview
-This little Plugin uses the Ns2Stats.com database to give players on your server automatically certain Badges.
+This little plugin uses different web APIs to give players on your server automatically certain Badges.
 
 "Ns2stats Badges" needs this [[http://steamcommunity.com/sharedfiles/filedetails/?id=191973881][mod]] to work properly.
 
