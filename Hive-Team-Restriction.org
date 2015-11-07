@@ -61,7 +61,7 @@ The file should be called "HiveTeamRestriction.json" and should be placed in the
 |CheckWL| Checks if the given player's wins / loses ration fits to the set minimum and maximum.|
 |CheckLevel| Checks if the given player's hive level fits to the set minimum and maximum.|
 |CheckRating| Checks if the given player's hive "skill" rating fits to the set minimum and maximum. More details about the hive skill rating can be found [[https://moultano.wordpress.com/2014/08/04/a-skill-ranking-system-for-natural-selection-2/][at Moultano's blog]].|
-|CheckPlaytime| Checks if the given player's at the hive tracked playtime in hours fits to the set minimum and maximum. If the "UseSteamTime" is set true the check also fetch and the at steam tracked playtime via the steam web api. Be aware that the steam web api is only limited to public available steam accounts!|
+|CheckPlaytime| Checks if the given player's at the hive tracked playtime in hours fits to the set minimum and maximum. If the "UseSteamTime" is set true the check also fetchs the at steam tracked playtime via the steam web api. Be aware that the steam web api is only limited to public available steam accounts!|
 
 ** Other Config Options
 |Option|Description|
