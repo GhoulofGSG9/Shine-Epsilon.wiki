@@ -10,7 +10,7 @@ If you would like to exclude a user from the checks just grant him access to *sh
 
 ** Config
 
-Each Check has a minimum and maximum to be used. In case the maximum is 0 the check will only use the minimum. Furthermore as mentioned before you can enable and disable each check independently via the the Enable option.
+Each Check has a minimum and maximum to be used. In case the maximum is 0 the check will only use the minimum. Furthermore as mentioned before you can enable and disable each check independently via the Enable option.
 
 #+BEGIN_EXAMPLE
 {
