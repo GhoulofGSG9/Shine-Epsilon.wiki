@@ -3,7 +3,7 @@ This plugin is a rewrite of the original [[http://steamcommunity.com/sharedfiles
 
 PregamePlus aims to help low population servers start up and reduces the rate at which they might get empty.
 
-It unlocks a "Sandbox" Playmode while the round hasn't started yet so the players have access to all weapons, upgrades and alien classes.
+It unlocks a "Sandbox" playmode while the round hasn't started yet so the players have access to all weapons, upgrades and alien classes.
 
 To make sure players don't misunderstand this "Sandbox Mode" as a started game the plugin displayes a status message and the scoreboard doesn't get updated at all.
 
