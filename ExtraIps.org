@@ -16,4 +16,4 @@ The file should be called "ExtraIps.json" and should be placed in the directory 
 ** Config Options
 |Option|Description|
 |------+-----------|
-|MinPlayer|Each number in this value list is the player limit for one Infantry Portal. So 2 list entries = 2 Ips and so on.|
+|MinPlayer|Each number in this value list is the player limit for one extra Infantry Portal. So 2 list entries = 2 extra Infantry Portal and so on.|
