@@ -15,17 +15,21 @@ The default config looks something like this:
 #+BEGIN_EXAMPLE
 {
     "InformMessage":"This server is rookies only",
+    "AllowSpectating":true,
     "ShowInform":false,
+    "CommanderBots":true,
     "Kick":true,
+    "MaxBots":12,
     "KickMessage":"You will be kicked in %s seconds",
     "MaxLevel":5,
-    "ShowSwitchAtBlock":false,
-    "WaitMessage":"Please wait while we fetch your stats.",
+    "UseRookieOnlyMode":true,
+    "BlockMessage":"This server is rookies only",
+    "CommanderBotSwapping":true,
     "Kicktime":20,
-    "Mode":1,
     "MaxPlaytime":20,
-    "AllowSpectating":true,
-    "BlockMessage":"This server is rookies only"
+    "WaitMessage":"Please wait while your data is retrieved",
+    "Mode":1,
+    "ShowSwitchAtBlock":false
   }
 #+END_EXAMPLE
 
@@ -34,17 +38,23 @@ The file should be called "RookiesOnly.json" and should be placed in the directo
 The %s placeholders will be replaced by given plugin message values.
 
 ** Config Options
-|Option|Description|Message Values|
-|------+-----------|------|
-|Mode| What mode should be used for the check|  |
-|MaxPlaytime| Max Playtime ( in hours ) players have to fit to to pass the team check|  |
-|MaxLevel| Max level a player is allowed to have to pass the team check|  |
-|ShowSwitchAtBlock|If true, the plugin will show the switchmenu of the [[https://github.com/Person8880/Shine/wiki/Server-switch][Server Switch Plugin]] if a player gets blocked|  |
-|AllowSpectating|If true, the plugin will not block access to the spectator team|  |
-|InformAtConnect|If true the InformMessage is shown to rookies after they connect| |
-|InformMessage|Message which is shown at connect if InformAtConnect is true| |
-|BlockMessage|Message which will send to player who fail the check|  |
-|Kick|If true blocked players will be kicked after given time. | |
-|KickTime|Time in seconds until a player is kicked if KickBlockedPlayers is true.| |
+|Option|Description|
+|------+-----------|
+|Mode| What mode should be used for the check|
+|MaxPlaytime| Max Playtime ( in hours ) players have to fit to to pass the team check|
+|MaxLevel| Max level a player is allowed to have to pass the team check|
+|ShowSwitchAtBlock|If true, the plugin will show the switchmenu of the [[https://github.com/Person8880/Shine/wiki/Server-switch][Server Switch Plugin]] if a player gets blocked|
+|AllowSpectating|If true, the plugin will not block access to the spectator team|
+|InformMessage|Message which is shown at connect if InformAtConnect is true|
+|ShowInform|Determs if the InformMessage is shown to the clients after connect|
+|BlockMessage|Message which will send to player who fail the check|
+|Kick|If true blocked players will be kicked after given time. |
+|KickTime|Time in seconds until a player is kicked if KickBlockedPlayers is true.|
 |KickMessage|Message which is shown before a player is kicked| time left until kick |
-|WaitMessage|Message shown to users we haven't got the data from yet| |
+|WaitMessage|Message shown to users we haven't got the data from yet|
+|UseRookieOnlyMode| Should this server show up as rookie only in the server browser|
+|MaxBots| Amount of team slots that will be filled up with bots as soon as human players join the teams|
+|CommanderBots| If true commander bots will be added as well to fill up the teams|
+|CommanderBotSwapping| If true players are able to switch with the commander bots at any time by entering the command structure, also bots will replace commanders that just logged out|
+
+
