@@ -31,7 +31,7 @@ This plug-in allows you to set exact player count limits for each team.
 *** Team Options:
 |Option name|Description|
 |----+------|
-|InformAboutFreeSpace|Which team's players should we inform suing the *InformMessage* if this teams player count just dropped below the max limit|
+|InformAboutFreeSpace|Which team's players should we inform using the *InformMessage* if this teams player count just dropped below the max limit|
 |MaxPlayers|The maximum amount of players allowed for this team|
 |TooManyMessage|The message which get sent to players who attempt to join this team in case it is already full. (above *MaxPlayers*)|
 
