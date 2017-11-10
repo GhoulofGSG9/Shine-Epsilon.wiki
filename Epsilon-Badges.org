@@ -3,6 +3,8 @@ This little plugin uses different web APIs to give players on your server automa
 
 This plugin needs [[http://steamcommunity.com/sharedfiles/filedetails/?id=191973881][Badges+]] to work properly.
 
+For ensl.org team badges you additionally need the [[http://steamcommunity.com/sharedfiles/filedetails/?id=1089075400][NSL Team Badges]] workshop mod.
+
 If you want to add yourself custom badges you will need to activate the [[https://github.com/Person8880/Shine/wiki/Badges][Badge Plugin]] of Shine
 
 Here is a image how the result looks like:
@@ -14,9 +16,14 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "Steambadges": true,
-    "Flags": true
-  }
+    "Debug":false,
+    "ENSLTeams":true,
+    "ENSLTeamsRow":4,
+    "Flags":true,
+    "FlagsRow":2,
+    "SteamBadges":true,
+    "SteamBadgesRow":5,
+}
 #+END_EXAMPLE
 
 The file should be called "EpsilonBadges.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
@@ -24,5 +31,9 @@ The file should be called "EpsilonBadges.json" and should be placed in the direc
 ** Config Options
 |Option|Description|
 |------+-----------|
-|Steambadges|Will enable the ns2 steam trading card badges|
-|Flags|Will enable flags based on the player's IP.|
+|Flags|Set to True to give the player a country flag badge based on the player's IP. In case the IP couldn't be resolved the UN flag is used.|
+|FlagsRow|Set which badge row is used to display the country flags. Change the row option if you want to change the order of the custom badges.|
+|SteamBadges|Set to True to give the player badges based on the steam trading card level they unlocked.|
+|SteamBadgesRow|Set which badge row is used to display the steam trading cards badges|
+|ENSLTeams|Set to True to give the a player badge based on their current active ensl.org team.|
+|ENSLTeamsRow|Set which badge row is used to display the ensl.org team badges|
