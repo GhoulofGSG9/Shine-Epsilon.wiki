@@ -31,7 +31,6 @@ These are all the plug-ins that are shipped with Epsilon Package:
 * [Killstreak](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/Killstreak)
 * [NoRookies](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/NoRookies)
 * [PregamePlus](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/PregamePlus)
-* [RookiesOnly](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/Rookies-Only)
 * [CustomSpawns](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/CustomSpawns)
 * [EpsilonBadges](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/Epsilon-Badges)
 * [ExtraIps](https://github.com/GhoulofGSG9/Shine-Epsilon/wiki/ExtraIps)
